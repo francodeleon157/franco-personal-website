@@ -1,0 +1,90 @@
+:root {
+  --navy: #12304a;
+  --blue: #2e6f9e;
+  --cream: #f5f7f9;
+  --text: #25313b;
+  --muted: #61717d;
+  --border: #d8e0e6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--cream);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.hero {
+  color: white;
+  background: linear-gradient(135deg, var(--navy), var(--blue));
+  padding: 3rem 1.5rem;
+}
+
+.hero-content, .container {
+  width: min(100% - 2rem, 960px);
+  margin: 0 auto;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.portrait {
+  width: 150px;
+  height: 150px;
+  border: 4px solid white;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #dbe7ee;
+}
+
+.eyebrow {
+  margin: 0;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-size: .8rem;
+  opacity: .85;
+}
+
+h1, h2, h3 { line-height: 1.2; }
+h1 { margin: .25rem 0; font-size: clamp(2.2rem, 6vw, 4rem); }
+h2 { color: var(--navy); margin-top: 0; }
+h3 { margin-bottom: .2rem; color: var(--blue); }
+
+.subtitle { margin: 0; font-size: 1.1rem; }
+.hero-links { margin: .75rem 0 0; font-size: .95rem; }
+.hero a { color: white; }
+
+section {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(18, 48, 74, .06);
+}
+
+.entry + .entry { margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid var(--border); }
+.entry p { margin: .25rem 0; }
+.meta { color: var(--muted); font-style: italic; }
+li { margin: .35rem 0; }
+
+.notice { padding: .75rem 1rem; color: #664d03; background: #fff8dc; border-left: 4px solid #e5b93f; }
+.table-wrapper { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 650px; }
+caption { margin-bottom: .5rem; text-align: left; color: var(--muted); }
+th, td { padding: .8rem; border: 1px solid var(--border); text-align: left; }
+th { color: white; background: var(--navy); }
+tbody tr:nth-child(even) { background: #f1f6f9; }
+
+footer { padding: 1.5rem; color: white; text-align: center; background: var(--navy); }
+
+@media (max-width: 600px) {
+  .hero-content { flex-direction: column; text-align: center; }
+  section { padding: 1.1rem; }
+}
